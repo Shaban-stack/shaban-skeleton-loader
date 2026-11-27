@@ -1,0 +1,370 @@
+# Copyright (C) 2026 sitebyshaban
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Shaban Skeleton Loader 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shaban-skeleton-loader\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: shaban-skeleton-loader\n"
+
+#: admin/views/dashboard.php:29
+msgid "General"
+msgstr ""
+
+#: admin/views/dashboard.php:30
+msgid "Appearance"
+msgstr ""
+
+#: admin/views/dashboard.php:31
+msgid "Performance"
+msgstr ""
+
+#: admin/views/dashboard.php:32
+msgid "Advanced"
+msgstr ""
+
+#: admin/views/dashboard.php:37
+msgid "Light"
+msgstr ""
+
+#: admin/views/dashboard.php:43
+msgid "Cool blue"
+msgstr ""
+
+#: admin/views/dashboard.php:49
+msgid "Warm"
+msgstr ""
+
+#: admin/views/dashboard.php:55
+msgid "Dark"
+msgstr ""
+
+#: admin/views/dashboard.php:63
+msgid "Shimmer"
+msgstr ""
+
+#: admin/views/dashboard.php:64
+msgid "Pulse"
+msgstr ""
+
+#: admin/views/dashboard.php:65
+msgid "Static"
+msgstr ""
+
+#: admin/views/dashboard.php:69 admin/views/dashboard.php:78 includes/class-sbsl-admin.php:47
+msgid "Shaban Skeleton Loader"
+msgstr ""
+
+#: admin/views/dashboard.php:81
+msgid "Skeleton loading screens that match your page exactly. No templates, no setup."
+msgstr ""
+
+#: admin/views/dashboard.php:87 admin/views/dashboard.php:346
+msgid "Preview on my site"
+msgstr ""
+
+#: admin/views/dashboard.php:100
+msgid "Skeleton loading"
+msgstr ""
+
+#: admin/views/dashboard.php:101 includes/class-sbsl-admin.php:83
+msgid "Active - visitors see a skeleton while pages load."
+msgstr ""
+
+#: admin/views/dashboard.php:101 includes/class-sbsl-admin.php:84
+msgid "Paused - your pages load normally."
+msgstr ""
+
+#: admin/views/dashboard.php:106
+msgid "Enable skeleton loading"
+msgstr ""
+
+#: admin/views/dashboard.php:110
+msgid "Settings sections"
+msgstr ""
+
+#: admin/views/dashboard.php:118
+msgid "Where should it appear?"
+msgstr ""
+
+#: admin/views/dashboard.php:124
+msgid "Whole website"
+msgstr ""
+
+#: admin/views/dashboard.php:125
+msgid "Every page, post and product."
+msgstr ""
+
+#: admin/views/dashboard.php:132
+msgid "Home page only"
+msgstr ""
+
+#: admin/views/dashboard.php:133
+msgid "Your front page and blog index."
+msgstr ""
+
+#: admin/views/dashboard.php:138
+msgid "Visitors"
+msgstr ""
+
+#: admin/views/dashboard.php:141 admin/views/dashboard.php:147
+msgid "Hide for administrators"
+msgstr ""
+
+#: admin/views/dashboard.php:142
+msgid "Admins see the normal page without the skeleton. Handy while you are editing."
+msgstr ""
+
+#: admin/views/dashboard.php:151
+msgid "How it works"
+msgstr ""
+
+#: admin/views/dashboard.php:153
+msgid "Hides the page instantly"
+msgstr ""
+
+#: admin/views/dashboard.php:153
+msgid "No flash of half-loaded content."
+msgstr ""
+
+#: admin/views/dashboard.php:154
+msgid "Measures every element"
+msgstr ""
+
+#: admin/views/dashboard.php:154
+msgid "Each text line, image, video, button and background image."
+msgstr ""
+
+#: admin/views/dashboard.php:155
+msgid "Draws matching shapes"
+msgstr ""
+
+#: admin/views/dashboard.php:155
+msgid "Same size, same position, then fades out when loaded."
+msgstr ""
+
+#: admin/views/dashboard.php:161
+msgid "Color presets"
+msgstr ""
+
+#: admin/views/dashboard.php:173 admin/views/dashboard.php:179
+msgid "Auto-detect page colors"
+msgstr ""
+
+#: admin/views/dashboard.php:174
+msgid "Use your site background and switch to light shapes on dark sites automatically."
+msgstr ""
+
+#: admin/views/dashboard.php:186
+msgid "Page background"
+msgstr ""
+
+#: admin/views/dashboard.php:186
+msgid "Before render, or when auto-detect is off"
+msgstr ""
+
+#: admin/views/dashboard.php:190
+msgid "Skeleton color"
+msgstr ""
+
+#: admin/views/dashboard.php:190
+msgid "The placeholder shapes"
+msgstr ""
+
+#: admin/views/dashboard.php:194
+msgid "Shine color"
+msgstr ""
+
+#: admin/views/dashboard.php:194
+msgid "The moving highlight"
+msgstr ""
+
+#: admin/views/dashboard.php:198
+msgid "Animation"
+msgstr ""
+
+#: admin/views/dashboard.php:199
+msgid "Animation style"
+msgstr ""
+
+#: admin/views/dashboard.php:210
+msgid "Animation speed"
+msgstr ""
+
+#: admin/views/dashboard.php:214
+msgid "Seconds per sweep. Lower is faster."
+msgstr ""
+
+#: admin/views/dashboard.php:219
+msgid "Text bar roundness"
+msgstr ""
+
+#: admin/views/dashboard.php:223
+msgid "Corner radius of the text lines. Images keep their own radius."
+msgstr ""
+
+#: admin/views/dashboard.php:231
+msgid "Minimum display time"
+msgstr ""
+
+#: admin/views/dashboard.php:235
+msgid "Prevents a quick flash on very fast page loads."
+msgstr ""
+
+#: admin/views/dashboard.php:240
+msgid "Maximum display time"
+msgstr ""
+
+#: admin/views/dashboard.php:244
+msgid "Safety limit. The real page is shown after this even if something is still loading."
+msgstr ""
+
+#: admin/views/dashboard.php:248
+msgid "Using a caching or optimization plugin?"
+msgstr ""
+
+#: admin/views/dashboard.php:249
+msgid "Exclude frontend.js of this plugin from \"delay JS\", \"defer JS\" and \"combine JS\". If it is delayed, the skeleton will not appear (the page still loads normally)."
+msgstr ""
+
+#: admin/views/dashboard.php:252
+msgid "Keeping speed scores high"
+msgstr ""
+
+#: admin/views/dashboard.php:253
+msgid "The real page is hidden while the skeleton shows. A maximum between 3000 and 6000 ms keeps Core Web Vitals healthy."
+msgstr ""
+
+#: admin/views/dashboard.php:260
+msgid "Skip these elements"
+msgstr ""
+
+#: admin/views/dashboard.php:262
+msgid "CSS selectors separated by commas. Matching elements get no skeleton shapes."
+msgstr ""
+
+#: admin/views/dashboard.php:266
+msgid "Skip a single element"
+msgstr ""
+
+#: admin/views/dashboard.php:272
+msgid "Add the class %s to any element in your theme or page builder."
+msgstr ""
+
+#: admin/views/dashboard.php:281
+msgid "For developers"
+msgstr ""
+
+#: admin/views/dashboard.php:287
+msgid "Filters: %1$s (return false to disable on specific pages) and %2$s (selectors for elements hidden until an entrance animation runs)."
+msgstr ""
+
+#: admin/views/dashboard.php:297
+msgid "Reset all settings to defaults"
+msgstr ""
+
+#: admin/views/dashboard.php:303
+msgid "Live preview"
+msgstr ""
+
+#: admin/views/dashboard.php:320
+msgid "Updates instantly as you change colors and animation."
+msgstr ""
+
+#: admin/views/dashboard.php:324
+msgid "Enjoying the plugin?"
+msgstr ""
+
+#: admin/views/dashboard.php:327 includes/class-sbsl-admin.php:78
+msgid "Thank you! Your review means a lot."
+msgstr ""
+
+#: admin/views/dashboard.php:329
+msgid "Tap a star to leave a quick review on WordPress.org. It helps other site owners find it."
+msgstr ""
+
+#: admin/views/dashboard.php:330 includes/class-sbsl-admin.php:145
+msgid "Rate this plugin"
+msgstr ""
+
+#: admin/views/dashboard.php:332 includes/class-sbsl-admin.php:86
+msgid "Rate %d out of 5 stars"
+msgstr ""
+
+#: admin/views/dashboard.php:342
+msgid "Help and support"
+msgstr ""
+
+#: admin/views/dashboard.php:344
+msgid "Support forum"
+msgstr ""
+
+#: admin/views/dashboard.php:345
+msgid "Write a review"
+msgstr ""
+
+#: admin/views/dashboard.php:353
+msgid "Made by %s"
+msgstr ""
+
+#: admin/views/dashboard.php:371 includes/class-sbsl-admin.php:80
+msgid "All changes saved"
+msgstr ""
+
+#: admin/views/dashboard.php:372
+msgid "Save changes"
+msgstr ""
+
+#: admin/views/rating-notice.php:18
+msgid "Enjoying Shaban Skeleton Loader?"
+msgstr ""
+
+#: admin/views/rating-notice.php:19
+msgid "A quick 5-star review takes under a minute and helps other WordPress users find the plugin. Thank you!"
+msgstr ""
+
+#: admin/views/rating-notice.php:21
+msgid "Rate it now"
+msgstr ""
+
+#: admin/views/rating-notice.php:22
+msgid "Maybe later"
+msgstr ""
+
+#: admin/views/rating-notice.php:23
+msgid "Already did / no thanks"
+msgstr ""
+
+#: includes/class-sbsl-admin.php:48
+msgid "Skeleton Loader"
+msgstr ""
+
+#: includes/class-sbsl-admin.php:79
+msgid "Reset every setting to its default value? You still need to press Save."
+msgstr ""
+
+#: includes/class-sbsl-admin.php:81
+msgid "You have unsaved changes"
+msgstr ""
+
+#: includes/class-sbsl-admin.php:82
+msgid "Settings saved"
+msgstr ""
+
+#: includes/class-sbsl-admin.php:129
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-sbsl-admin.php:146
+msgid "Support"
+msgstr ""
+
+#: includes/class-sbsl-frontend.php:156
+msgid "Skeleton preview"
+msgstr ""
+
+#: includes/class-sbsl-frontend.php:157
+msgid "Show real page"
+msgstr ""

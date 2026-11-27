@@ -1,0 +1,32 @@
+name: Deploy to WordPress.org
+
+# Push a version tag (e.g. 1.0.1) to publish that release to the WordPress.org plugin repository.
+on:
+  push:
+    tags:
+      - '*'
+  workflow_dispatch:   # manual run = dry run (nothing is published)
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish to WordPress.org
+        if: github.event_name == 'push'
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: shaban-skeleton-loader
+
+      - name: Dry run (no publish)
+        if: github.event_name == 'workflow_dispatch'
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        env:
+          DRY_RUN: 'true'
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: shaban-skeleton-loader
