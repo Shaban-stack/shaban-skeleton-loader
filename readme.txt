@@ -33,7 +33,7 @@ When a visitor opens a page, the plugin:
 * Skip any element with a CSS selector or the class `sbsl-ignore`
 * "Preview on my site" button for administrators
 
-Works with any theme and with page builders such as Elementor, Gutenberg, WooCommerce and others. Page-builder editors and previews are excluded automatically.
+Works with any theme, with the block editor and page builders such as Elementor, and with WooCommerce stores. Page-builder editors and previews are excluded automatically.
 
 = Privacy =
 
