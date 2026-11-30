@@ -12,8 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
+      - {name: Build plugin folder, run: "mkdir /tmp/sbsl && rsync -a --exclude=.git --exclude-from=.distignore ./ /tmp/sbsl/"}
       - name: Run Plugin Check
         uses: WordPress/plugin-check-action@v1
         with:
-          build-dir: '.'
+          build-dir: /tmp/sbsl
